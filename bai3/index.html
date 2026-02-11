@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Quản Lí Sách</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+<h2>Quản Lí Sách</h2>
+<table>
+    <thead>
+    <tr>
+        <th>Mã số sách</th>
+        <th>Tên Sách</th>
+        <th>Năm xuất bản</th>
+        <th>Số quyển</th>
+        <th>Tình trạng</th>
+    </tr>
+    </thead>
+    <tbody id="tb"></tbody>
+</table>
+<div class="btns">
+    <button onclick="themSachDaCo()">Thêm Sách Đã Có</button>
+    <button onclick="themSachMoi()">Thêm Sách Mới</button>
+    <button onclick="muonSach()">Mượn Sách</button>
+    <button onclick="sachNhieuNhat()">Hiển Thị Sách Nhiều Nhất</button>
+</div>
+<script src="main.js"></script>
+</body>
+</html>
